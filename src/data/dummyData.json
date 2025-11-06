@@ -1,0 +1,90 @@
+
+{
+  "welcomeStats": [
+    { "id": "stat-1", "label": "80+ Standards" },
+    { "id": "stat-2", "label": "180+ Metrics" },
+    { "id": "stat-3", "label": "Real-time Monitoring" }
+  ],
+  "sidebarCategories": [
+    { "id": "metrics", "name": "Metrics", "count": 11 },
+    { "id": "policies", "name": "Policies", "count": 5 },
+    { "id": "incidents", "name": "Incidents", "count": 2 },
+    { "id": "risks", "name": "Risks", "count": 4 }
+  ],
+  "metricGroups": [
+    {
+      "groupName": "Access Control",
+      "metrics": [
+        { "id": "ac-1", "text": "% of systems with automated access review processes" },
+        { "id": "ac-2", "text": "% of systems which have account management via an architecturally approved solution" }
+      ]
+    },
+    {
+      "groupName": "Architectural Conformance Standard",
+      "metrics": [
+        { "id": "acs-1", "text": "% Architectural Developments driving strategic solutions (only)" },
+        { "id": "acs-2", "text": "% Architectural Developments introducing 'significant' new technology solutions" }
+      ]
+    },
+    {
+      "groupName": "Data Privacy",
+      "metrics": [
+        { "id": "dp-1", "text": "% systems under the control of a strategic Application Data Landscaping solution" },
+        { "id": "dp-2", "text": "% systems with up-to-date data landscaping records" }
+      ]
+    },
+    {
+      "groupName": "Data Retention",
+      "metrics": [
+        { "id": "dr-1", "text": "Percentage of RRAL rated Tier 1 and Tier 2 systems that are compliant with the Retention Schedule" },
+        { "id": "dr-2", "text": "Percentage of RRAL-rated Tier 3, Tier 4 and Tier 5 systems that are compliant with the Retention Schedule" },
+        { "id": "dr-3", "text": "Percentage of TOTAL systems that are compliant with the Retention Schedule" }
+      ]
+    },
+    {
+      "groupName": "Electronic Communications Security Standard",
+      "metrics": [
+        { "id": "ecss-1", "text": "% colleague service devices & BYOD built and operating using the approved digital workplace Standards" },
+        { "id": "ecss-2", "text": "% of Latest Browser Version" }
+      ]
+    }
+  ],
+  
+  "policyGroups": [
+    {
+      "groupName": "Data Management",
+      "policies": [
+        { "id": "pol-1", "text": "Data Classification Policy" },
+        { "id": "pol-2", "text": "Data Retention Policy" }
+      ]
+    },
+    {
+      "groupName": "User Access",
+      "policies": [
+        { "id": "pol-3", "text": "Acceptable Use Policy" },
+        { "id": "pol-4", "text": "Password Management Policy" },
+        { "id": "pol-5", "text": "Remote Access Policy" }
+      ]
+    }
+  ],
+  "incidentGroups": [
+    {
+      "groupName": "Security Incidents (Last 30 Days)",
+      "incidents": [
+        { "id": "inc-1", "text": "Phishing Attempt (High Severity)" },
+        { "id": "inc-2", "text": "Malware Detected on Endpoint (Medium)" }
+      ]
+    }
+  ],
+  "riskGroups": [
+    {
+      "groupName": "Top Identified Risks",
+      "risks": [
+        { "id": "risk-1", "text": "Risk of unauthorized data access (High)" },
+        { "id": "risk-2", "text": "Risk of non-compliance with GDPR (Medium)" },
+        { "id": "risk-3", "text": "Risk of third-party vendor breach (Medium)" },
+        { "id": "risk-4", "text": "Risk of system downtime (Low)" }
+      ]
+    }
+  ]
+}
