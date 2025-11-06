@@ -11,6 +11,10 @@
     { "id": "incidents", "name": "Incidents", "count": 2 },
     { "id": "risks", "name": "Risks", "count": 4 }
   ],
+  "recommended": {
+    "metrics": ["ac-1", "ac-2", "acs-1"],
+    "policies": ["pol-1", "pol-3"]
+  },
   "metricGroups": [
     {
       "groupName": "Access Control",

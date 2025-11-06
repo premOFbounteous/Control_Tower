@@ -51,7 +51,14 @@ export interface RiskGroup {
   risks: Risk[];
 }
 
-// --- Main AppData Type ---
+
+// --- Recommended Types (NEW) ---
+export interface RecommendedData {
+  metrics: string[]; // Sirf IDs ki list
+  policies: string[]; // Sirf IDs ki list
+}
+
+// --- Main AppData Type (Updated) ---
 export interface AppData {
   welcomeStats: WelcomeStat[];
   sidebarCategories: SidebarCategory[];
@@ -59,4 +66,5 @@ export interface AppData {
   policyGroups: PolicyGroup[];
   incidentGroups: IncidentGroup[];
   riskGroups: RiskGroup[];
+  recommended: RecommendedData; // <-- YEH NAYA ADD HUA HAI
 }
